@@ -1,0 +1,2 @@
+import{circleHit}from"./collision.js";
+export class Token{constructor(x,y){this.x=x;this.y=y;this.vx=0;this.vy=0;this.r=8;this.protected=false;this.lost=false}update(dt,wind=0){if(this.protected)return;this.vx+=wind*.8*dt;this.vy+=18*dt;this.x+=this.vx*dt;this.y+=this.vy*dt;if(this.y>610)this.lost=true}render(c){c.fillStyle=this.protected?"#FFB52E":"#42D9E8";c.beginPath();c.arc(this.x,this.y,this.r,0,Math.PI*2);c.fill()}}
