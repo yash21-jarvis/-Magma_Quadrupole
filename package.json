@@ -1,0 +1,1 @@
+{"name":"magma-quadrupole","private":true,"type":"module","scripts":{"test":"node --test"}}
