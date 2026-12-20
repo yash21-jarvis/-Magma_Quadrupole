@@ -1,0 +1,1 @@
+export class Score{constructor(){this.energy=100;this.attempts=3;this.accuracy=0;this.tokens=0;this.elapsed=0}update(dt,ions,tokens){this.elapsed+=dt;this.accuracy=ions/(ions||1);this.tokens=tokens}stars(){const efficiency=this.energy/100;return this.accuracy>.8&&efficiency>.5?3:this.accuracy>.5?2:1}}
