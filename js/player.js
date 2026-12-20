@@ -1,0 +1,1 @@
+export class Player{constructor(){this.x=120;this.y=500;this.speed=170}move(dx,dy,dt){this.x=Math.max(20,Math.min(940,this.x+dx*this.speed*dt));this.y=Math.max(320,Math.min(580,this.y+dy*this.speed*dt))}render(c){c.fillStyle="#E9E4DA";c.fillRect(this.x-8,this.y-18,16,36);c.fillStyle="#FFB52E";c.beginPath();c.arc(this.x,this.y-24,7,0,Math.PI*2);c.fill()}}
