@@ -1,0 +1,1 @@
+export function magneticForce(x,y,velocity,config="A",{kx=.8,ky=.8,s=1}={}){const horizontal=config==="A"?-kx*x:kx*x,vertical=config==="A"?ky*y:-ky*y;return{x:horizontal*s-velocity.x*.08,y:vertical*s-velocity.y*.08}}
