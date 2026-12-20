@@ -1,0 +1,3 @@
+@media(max-width:700px){.stone-panel{padding:20px}.stone-panel h1{font-size:32px}.hud-row{font-size:12px}.hud-panel{min-width:0;padding:5px}.virtual-controls{display:flex;position:absolute;bottom:20px;left:14px;pointer-events:auto}.virtual-controls button{width:44px;height:44px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+

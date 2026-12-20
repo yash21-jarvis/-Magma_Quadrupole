@@ -1,0 +1,5 @@
+:root{--obsidian:#171719;--magma:#FF641C;--lava:#D93620;--gold:#FFB52E;--cyan:#42D9E8;--basalt:#55545B;--ash:#E9E4DA;--purple:#442C58}
+*{box-sizing:border-box}html,body{width:100%;height:100%;margin:0;overflow:hidden;background:var(--obsidian);color:var(--ash);font-family:Rajdhani,system-ui,sans-serif}
+#app{position:relative;width:100%;height:100%}#game-canvas{width:100%;height:100%;display:block;touch-action:none}#interface-layer{position:absolute;inset:0;pointer-events:none}
+#interface-layer button,#interface-layer [tabindex]{pointer-events:auto}
+
